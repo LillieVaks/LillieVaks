@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Reds
+- 👋 Hi, I’m @Lils
 - 👀 I’m interested in learning to code...
 - 🌱 I’m currently learning HTML, CSS, JAVA
 
